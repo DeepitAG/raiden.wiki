@@ -7,7 +7,7 @@
     * [getPartners](#getPartners)
 * [Token](#Token)
     * [newTokenNetwork](#newTokenNetwork)
-    * getRegisteredTokens
+    * [getRegisteredTokens](#getRegisteredTokens)
 * [Misc](#Misc)
     * [url](#url)
     * [setProvider](#setProvider)
